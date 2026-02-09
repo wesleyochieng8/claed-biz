@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 let cart = JSON.parse(localStorage.getItem("cart")) || [];
 
 function addToCart(name, price) {
@@ -48,3 +49,16 @@ if (form) {
 
 
 
+=======
+let total = 0;
+
+function addToCart(productName, price) {
+    const cart = document.getElementById("cart");
+    const item = document.createElement("li");
+    item.textContent = productName + " - Ksh " + price;
+    cart.appendChild(item);
+
+    total += price;
+    document.getElementById("total").textContent = total;
+}
+>>>>>>> afe8000330db8db014a97e1abb9a8d116187edab
